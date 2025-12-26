@@ -1,0 +1,23 @@
+/* NAVBAR */
+
+.navbar-custom {
+  background: linear-gradient(to right, #6366f1, #4f46e5);
+  padding: 12px 20px;
+}
+
+.navbar-custom a {
+  color: white;
+  font-weight: 500;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.navbar-custom a:hover {
+  text-decoration: underline;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: white;
+}

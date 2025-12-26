@@ -1,0 +1,22 @@
+/* ANALYTICS */
+
+.analytics-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.analytics-box {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.analytics-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #4338ca;
+}

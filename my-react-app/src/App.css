@@ -1,0 +1,18 @@
+
+.chart-panel{ display:flex; flex-direction:column; gap:14px; align-items:center; }
+
+.chart-card{
+  width:100%;
+  max-width:360px;
+  padding:18px;
+  border-radius:12px;
+  background: linear-gradient(180deg,#fff,#fbfdff);
+  border:1px solid rgba(15,23,42,0.04);
+  box-shadow: 0 8px 24px rgba(15,23,42,0.06);
+}
+
+.chart-legend{ display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:10px; }
+
+.legend-item{ display:flex; gap:8px; align-items:center; font-size:13px; color:var(--muted); }
+
+.legend-dot{ width:12px; height:12px; border-radius:50%; box-shadow: 0 3px 10px rgba(2,6,23,0.08); }

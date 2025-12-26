@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-calm: #2c5f6e; /* Deep Teal */
+  --bg-soft: #f0f7f9;      /* Mist Blue */
+  --accent-sage: #8fb9a8;  /* Soft Sage */
+}
+
+body {
+  @apply bg-[#f0f7f9] text-[#2c5f6e] font-sans;
+  background-image: radial-gradient(circle at top right, #e0f2f1, transparent);
+  min-height: 100vh;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl rounded-3xl;
+}

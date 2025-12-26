@@ -1,0 +1,63 @@
+/* JOURNAL FORM */
+
+.journal-form {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.journal-form textarea {
+  width: 100%;
+  min-height: 120px;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #c7d2fe;
+}
+
+.journal-form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* MOOD SELECTOR */
+
+.mood-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.mood-item {
+  text-align: center;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.mood-item img {
+  width: 40px;
+  height: 40px;
+}
+
+.mood-item.active {
+  background-color: #e0e7ff;
+  border: 2px solid #6366f1;
+}
+
+/* JOURNAL CARD */
+
+.journal-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 5px solid #6366f1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.journal-card .date {
+  font-size: 0.75rem;
+  color: gray;
+}

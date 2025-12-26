@@ -1,0 +1,26 @@
+/* APP GLOBAL STYLES */
+
+body {
+  background: linear-gradient(to bottom right, #eef2ff, #f8fafc);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #1f2937;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #4338ca;
+}
+
+.card-shadow {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
